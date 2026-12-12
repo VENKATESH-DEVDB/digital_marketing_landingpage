@@ -367,8 +367,8 @@ p.wm-limited{margin:14px 0 0}
 .lg-trust{grid-area:trust;align-self:end}
 .lg-hero h1{font-size:clamp(32px,3.6vw,48px);margin:22px 0 20px}
 .lg-points{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px}
-.lg-points li{display:flex;gap:12px;align-items:center;font-size:17px;color:#eef2ff;font-weight:500}
-.lg-points li::before{content:"✓";flex:0 0 24px;height:24px;display:grid;place-items:center;background:#f59a43;color:#19234b;font-weight:800;font-size:13px}
+.lg-points li{display:flex;gap:12px;align-items:flex-start;font-size:17px;color:#eef2ff;font-weight:500}
+.lg-points li::before{content:"✓";flex:0 0 24px;height:24px;margin-top:2px;display:grid;place-items:center;background:#f59a43;color:#19234b;font-weight:800;font-size:13px}
 .lg-trust{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
 .lg-trust li{padding:10px 16px;background:rgba(17,18,22,.62);border:1px solid #53618a;font-size:14px;color:#c9d1ec;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
 .lg-trust b{font-family:'Space grotesk Variable',Arial,sans-serif;font-size:18px;color:#fff;margin-right:4px}
